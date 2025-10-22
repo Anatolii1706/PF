@@ -81,10 +81,8 @@ img {
   text-decoration: none;
   font-size: 14px;
   text-transform: uppercase;
-  transition-property: color, background-color;
-  transition-duration: 150ms;
-  transition-timing-function: ease-in-out;
-  transition-delay: 0ms, 150ms;
+  transition: color 150ms ease-in-out 0ms,
+    background-color 150ms ease-in-out 150ms;
 }
 
 .page-nav .link:hover,
